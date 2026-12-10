@@ -1,15 +1,15 @@
 {
   "bundleIdentifier": "studio.poston.mac",
-  "version": "1.3",
-  "build": 4,
+  "version": "1.4",
+  "build": 5,
   "minimumSystemVersion": "14.0",
   "published": "2026-12-10",
-  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.3.zip",
-  "sha256": "0d0697ede7708b05c08b16afabe666bcbd52e88085a194032480d9ecfff55812",
-  "size": 2282263,
+  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.4.zip",
+  "sha256": "87d2006df0929eb05eb69d4bacc23bd494f84b803a4b4ab6e968f786e3e4d80b",
+  "size": 2419658,
   "notes": [
-    "Downloads and update checks now use the poston GitHub Pages site.",
-    "Check for Updates can read the release feed directly from the app.",
-    "Includes nine channels, live post previews, image export and the full planner queue."
+    "Automatic update downloads, verification, installation and relaunch, with recovery if startup fails.",
+    "An automatic updates preference and an Install and restart action.",
+    "A fluid download site that scales smoothly with the window width."
   ]
 }

@@ -8,7 +8,7 @@ The public download site includes the current universal Mac app, release notes, 
 
 ## Updates
 
-Choose **poston → Check for Updates…**. Version 1.3 and later check the feed at [latest.json](https://leolunelove.github.io/poston/latest.json). Download the ZIP, quit poston and replace the app in Applications. Your saved workspace is stored separately in your user Library.
+Choose **poston → Check for Updates…**. Version 1.4 and later automatically check the feed at [latest.json](https://leolunelove.github.io/poston/latest.json). Updates download and verify automatically, then install and restart when the workspace is idle. Manage the preference in Check for Updates. Failed startup restores the previous app. Your saved workspace is stored separately in your user Library. Install version 1.4 once to enable future automatic installation.
 
 ## Channels
 
