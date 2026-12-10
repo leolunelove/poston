@@ -1,0 +1,15 @@
+{
+  "bundleIdentifier": "studio.poston.mac",
+  "version": "1.3",
+  "build": 4,
+  "minimumSystemVersion": "14.0",
+  "published": "2026-12-10",
+  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.3.zip",
+  "sha256": "0d0697ede7708b05c08b16afabe666bcbd52e88085a194032480d9ecfff55812",
+  "size": 2282263,
+  "notes": [
+    "Downloads and update checks now use the poston GitHub Pages site.",
+    "Check for Updates can read the release feed directly from the app.",
+    "Includes nine channels, live post previews, image export and the full planner queue."
+  ]
+}
