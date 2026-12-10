@@ -1,15 +1,16 @@
 {
   "bundleIdentifier": "studio.poston.mac",
-  "version": "1.4",
-  "build": 5,
+  "version": "1.5",
+  "build": 6,
   "minimumSystemVersion": "14.0",
   "published": "2026-12-10",
-  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.4.zip",
-  "sha256": "87d2006df0929eb05eb69d4bacc23bd494f84b803a4b4ab6e968f786e3e4d80b",
-  "size": 2419658,
+  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.5.zip",
+  "sha256": "685da53bc09f9ac3572c1a8f235641f6cfc8ea913fb3fdb0bd27cde9f7e94da4",
+  "size": 2480540,
   "notes": [
-    "Automatic update downloads, verification, installation and relaunch, with recovery if startup fails.",
-    "An automatic updates preference and an Install and restart action.",
-    "A fluid download site that scales smoothly with the window width."
+    "Unsaved post protection for Close and Quit, plus Save Draft and Schedule Post keyboard shortcuts.",
+    "Clearer scheduling feedback, image-only posts, and drafts labelled Not scheduled.",
+    "Improved empty states, channel defaults, planner controls and update window feedback.",
+    "More reliable Install and Restart when an update sheet is open."
   ]
 }
