@@ -51,3 +51,19 @@ async function loadRelease() {
 }
 if (typeof document !== 'undefined') loadRelease();
 if (typeof module !== 'undefined') module.exports = {compareBuild};
+
+if (typeof document !== 'undefined') {
+  const appearance = document.getElementById('appearance');
+  const preview = document.getElementById('dark-preview');
+  function renderAppearance() {
+    const theme = document.documentElement.dataset.theme;
+    appearance.value = theme;
+    preview.media = theme === 'dark' ? 'all' : theme === 'light' ? 'not all' : '(prefers-color-scheme: dark)';
+  }
+  renderAppearance();
+  appearance.addEventListener('change', () => {
+    document.documentElement.dataset.theme = appearance.value;
+    try { localStorage.setItem('poston-appearance',appearance.value); } catch {}
+    renderAppearance();
+  });
+}

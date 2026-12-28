@@ -1,16 +1,15 @@
 {
   "bundleIdentifier": "studio.poston.mac",
-  "version": "1.5",
-  "build": 6,
+  "version": "1.6",
+  "build": 7,
   "minimumSystemVersion": "14.0",
-  "published": "2026-12-10",
-  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.5.zip",
-  "sha256": "685da53bc09f9ac3572c1a8f235641f6cfc8ea913fb3fdb0bd27cde9f7e94da4",
-  "size": 2480540,
+  "published": "2026-12-28",
+  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.6.zip",
+  "sha256": "3a703a0c3fdabc2be5638193bc25401b8fe6313edd55033bd5b65a7cb4fb3d13",
+  "size": 2524561,
   "notes": [
-    "Unsaved post protection for Close and Quit, plus Save Draft and Schedule Post keyboard shortcuts.",
-    "Clearer scheduling feedback, image-only posts, and drafts labelled Not scheduled.",
-    "Improved empty states, channel defaults, planner controls and update window feedback.",
-    "More reliable Install and Restart when an update sheet is open."
+    "A refined dark appearance with charcoal surfaces, soft contrast and violet highlights.",
+    "A persistent Dark, Light or System appearance switch in the sidebar.",
+    "Adaptive colors across the planner, composer, channels, analytics and update window."
   ]
 }
