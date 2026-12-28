@@ -1,15 +1,15 @@
 {
   "bundleIdentifier": "studio.poston.mac",
-  "version": "1.7",
-  "build": 8,
+  "version": "1.8",
+  "build": 9,
   "minimumSystemVersion": "14.0",
   "published": "2026-12-28",
-  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.7.zip",
-  "sha256": "71e0e16bdbe53c452ee992e0323bd51e69298b3584f012601b50472e06b64b8d",
-  "size": 4437769,
+  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.8.zip",
+  "sha256": "ad9fe27f43d93616376bcbb4653cf0035b223f61f804e8b5710901b422d498b3",
+  "size": 4772554,
   "notes": [
-    "Browse your posts as square covers or a compact list. Filter by status or pin work you want to keep close.",
-    "Use the review bar to step through posts, open a full preview, or jump into editing.",
-    "See the whole image in the composer and preview, including portrait and landscape formats."
+    "Create a folder for each client, then add campaigns inside. Folder covers show the artwork from up to four posts.",
+    "Drag posts into folders or choose Move to from a post\u2019s menu. New posts start in the folder you\u2019re viewing.",
+    "Search by client or campaign. Moving posts keeps their scheduled times, and removing a folder keeps everything inside it."
   ]
 }
