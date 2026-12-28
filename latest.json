@@ -1,15 +1,15 @@
 {
   "bundleIdentifier": "studio.poston.mac",
-  "version": "1.6",
-  "build": 7,
+  "version": "1.7",
+  "build": 8,
   "minimumSystemVersion": "14.0",
   "published": "2026-12-28",
-  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.6.zip",
-  "sha256": "3a703a0c3fdabc2be5638193bc25401b8fe6313edd55033bd5b65a7cb4fb3d13",
-  "size": 2524561,
+  "downloadURL": "https://leolunelove.github.io/poston/releases/poston-1.7.zip",
+  "sha256": "71e0e16bdbe53c452ee992e0323bd51e69298b3584f012601b50472e06b64b8d",
+  "size": 4437769,
   "notes": [
-    "A refined dark appearance with charcoal surfaces, soft contrast and violet highlights.",
-    "A persistent Dark, Light or System appearance switch in the sidebar.",
-    "Adaptive colors across the planner, composer, channels, analytics and update window."
+    "Browse your posts as square covers or a compact list. Filter by status or pin work you want to keep close.",
+    "Use the review bar to step through posts, open a full preview, or jump into editing.",
+    "See the whole image in the composer and preview, including portrait and landscape formats."
   ]
 }
